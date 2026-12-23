@@ -1,0 +1,52 @@
+{
+  "data_quality": {
+    "raw_rows": 1067371,
+    "duplicates": 34335,
+    "no_customer_id": 235151,
+    "clean_sales_rows": 776577,
+    "cancellation_rows": 17586
+  },
+  "segmentation": {
+    "k": 4,
+    "silhouette": {
+      "3": 0.26581097435564016,
+      "4": 0.2975102938418213,
+      "5": 0.2754415724683713,
+      "6": 0.2680693321233269
+    },
+    "pca_components": 4,
+    "explained_variance": 0.9153940744138637
+  },
+  "churn": {
+    "roc_auc": 0.7876526751305278,
+    "pr_auc": 0.8098651316449496,
+    "test_churn_rate": 0.5644977168949772,
+    "train_customers": 4952,
+    "test_customers": 5256
+  },
+  "forecast": {
+    "model_one_week_ahead": {
+      "mae": 61434.458789139804,
+      "rmse": 69569.207659797,
+      "mape": 0.25196948406434916
+    },
+    "naive_last_week": {
+      "mae": 46885.22416666666,
+      "rmse": 57811.04361736438,
+      "mape": 0.20265495864963523
+    }
+  },
+  "optimisation": {
+    "budget": 10000,
+    "optimised_saved": 95095.56213678748,
+    "equal_split_saved": 77804.07301310278,
+    "converged": true
+  },
+  "insight": {
+    "text": "Here's a summary of the results and two suggested actions:\n\nThe company has a high churn risk of 52.8% in the \"Champions\" segment, which has 1836 customers. The \"Hibernating\" segment has a high churn risk of 62.0% with 890 customers. The company forecasts sales of 1,547,633 in the next 8 weeks.\n\nTo reduce churn and increase sales, I suggest:\n\n1. Target the \"Champions\" segment with a budget of 2286 to retain 52.8% of customers and potentially reduce churn.\n2. Allocate a budget of 500 to the \"Hibernating (2)\" segment to try and re-engage 78.5% of customers and increase sales.",
+    "source": "llama3.1",
+    "unverified_numbers": [
+      1.0
+    ]
+  }
+}
